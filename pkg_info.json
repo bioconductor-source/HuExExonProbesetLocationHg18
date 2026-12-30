@@ -1,0 +1,8 @@
+{
+  "filename": "HuExExonProbesetLocationHg18_0.0.2.tar.gz",
+  "maintainer": "Raffaele A. Calogero <raffaele.calogero@unito.it>",
+  "package": "HuExExonProbesetLocationHg18",
+  "source_ver": "src/contrib/HuExExonProbesetLocationHg18_0.0.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/HuExExonProbesetLocationHg18_0.0.2.tar.gz",
+  "version": "0.0.2"
+}
